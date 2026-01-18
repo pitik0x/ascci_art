@@ -1,0 +1,27 @@
+[project]
+name = "ascii-gen"
+version = "0.1.0"
+description = "Simple ASCII art generator for images, banners, and animations"
+authors = [{ name = "Kadavi" }]
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+    "Pillow>=9.0.0",
+    "pyfiglet>=0.9.0",
+    "rich>=12.0.0"
+]
+
+[project.scripts]
+"ascii-gen" = "ascii_gen.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 100
+target-version = ['py37']
+
+[tool.flake8]
+max-line-length = 100
+exclude = [".git", "__pycache__", ".venv", "build", "dist"]

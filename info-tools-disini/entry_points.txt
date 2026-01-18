@@ -1,0 +1,2 @@
+[console_scripts]
+ascii-gen = ascii_gen.cli:main
